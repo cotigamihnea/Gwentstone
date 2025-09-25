@@ -1,5 +1,5 @@
 
-# Proiect Java
+# Gwentstone
 
 Acest proiect Java conține mai multe clase și funcționalități pentru gestionarea unui joc de cărți. Mai jos este o descriere detaliată a structurii și funcționalităților din folderul `src`.
 
@@ -105,3 +105,5 @@ getPlayerTwoWins - Obține numărul de victorii ale jucătorului doi.
 Fiecare comandă este gestionată printr-un bloc switch, iar rezultatele sunt adăugate în output folosind ObjectMapper pentru a crea noduri JSON.  
 
 Clasa PlayGame este esențială pentru gestionarea logicii jocului, incluzând inițializarea jucătorilor, gestionarea acțiunilor și actualizarea stării jocului. Aceasta utilizează diverse clase și metode pentru a asigura desfășurarea corectă a jocului și pentru a genera rezultatele în format JSON.
+
+proiect realizat in decembrie 2024
