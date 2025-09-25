@@ -1,0 +1,103 @@
+commit 89edba5dc691dc7c056b57eb10eaa1a2e5c04fa3
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Sat Nov 16 13:06:52 2024 +0200
+
+    checkstyle done
+
+commit 77e6becb1b6137e85b06019ca0908cc6f714193c
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Fri Nov 8 16:03:09 2024 +0200
+
+    80/100
+
+commit 254ed632ebb0f8917664e8295d0a9573a5b29bdb
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Fri Nov 8 01:06:06 2024 +0200
+
+    il las asa umpic
+
+commit 47b79172a951f3da336121fcfe1b06a6a1e5a567
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Fri Nov 8 00:58:53 2024 +0200
+
+    am dat lok in si am uitat de commituri, mai am 3 task uri
+
+commit 1bdd970ba22d9a2fbba0f37385d6e323b3773cc0
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Thu Nov 7 21:53:46 2024 +0200
+
+    test 5
+
+commit 844dcb4424a8dddb77fef3b62f6f106c8ca45b49
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Thu Nov 7 20:28:45 2024 +0200
+
+    test 4
+
+commit 970b3c313eaab422cf09be43911a370b38de5109
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Thu Nov 7 20:07:25 2024 +0200
+
+    task 3 + table
+
+commit b0f5bb6dd28ceb2e89ca998e4f6df0dbcbcfa801
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Thu Nov 7 18:53:59 2024 +0200
+
+    task 2 + inlocuit checker
+
+commit f9c13dd53edec0eb791409b928c8f52837c10415
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Thu Nov 7 18:15:15 2024 +0200
+
+    backup 2 cred
+
+commit c2a2685c96ae14a65102d4cc1dbe563f9ec02d30
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Wed Nov 6 23:18:12 2024 +0200
+
+    backup
+
+commit f5857b5e5cc0d557e79729348063d22b035e5152
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Wed Nov 6 16:58:49 2024 +0200
+
+    primul task
+
+commit e59093a45f345465d9d5ca306e5d80b757ca4538
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Wed Nov 6 13:53:02 2024 +0200
+
+    primul output in json (urmeaza debugging)
+
+commit 29e3203f66642863d4e0bda76592886e2be29929
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Tue Nov 5 00:27:13 2024 +0200
+
+    este un inceput sper, am facut clasele in functie de ce am eu
+
+commit fc63a994477c5d99c6e9011c575783b030721853
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Tue Oct 29 19:41:18 2024 +0200
+
+    cred ca acum merge
+
+commit fde7a0576264eea381d389258e0c52a1572998fb
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Tue Oct 29 19:32:47 2024 +0200
+
+    Revert "Prima incercare de a lucra la clase"
+    
+    This reverts commit c3664f60118b8dd57b6c3694fce8e2b738b3eaea.
+
+commit c3664f60118b8dd57b6c3694fce8e2b738b3eaea
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Tue Oct 29 19:31:52 2024 +0200
+
+    Prima incercare de a lucra la clase
+
+commit 4caba76f317f2826cdbe5189c4bc2e5a7c80e016
+Author: Mihnea <andrei.cotiga@stud.acs.upb.ro>
+Date:   Mon Oct 28 14:36:36 2024 +0200
+
+    Hello World!
